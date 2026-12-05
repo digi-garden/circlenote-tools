@@ -18,7 +18,7 @@
 import data from '@digi-garden/circlenote-tools/tools.json';
 ```
 
-新しい版のタグが付くと、各ツールの Dependabot が更新の PR を作ります。
+新しい版のタグが付くと、各ツールの Dependabot が更新の PR を作ります。Dependabot の定期実行は月曜の朝なので、急ぐときは各ツールのリポジトリの Insights → Dependency graph → Dependabot から「Check for updates」を実行します。
 
 ## ツールを追加するとき
 
