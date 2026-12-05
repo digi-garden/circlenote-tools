@@ -1,6 +1,6 @@
 {
   "name": "@digi-garden/circlenote-tools",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "CircleNote（circle-note.com）で公開中のツールの一覧",
   "license": "MIT",
   "type": "module",
