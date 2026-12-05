@@ -1,0 +1,28 @@
+{
+  "tools": [
+    {
+      "id": "mask-unmask",
+      "label": "Mask & Unmask",
+      "path": "/mask-unmask/",
+      "description": "生成AIへ文章やログを渡す前に機密情報を仮名化し、回答をあとから復元できるブラウザ内完結のツールです。"
+    },
+    {
+      "id": "context-packer",
+      "label": "Context-Packer",
+      "path": "/context-packer/",
+      "description": "生成AIに渡すコンテキストを整理するためのツールです。"
+    },
+    {
+      "id": "vram-calculator",
+      "label": "VRAM Calculator",
+      "path": "/vram-calculator/",
+      "description": "GPUメモリ（VRAM）の必要量を検討するための計算ツールです。"
+    },
+    {
+      "id": "snap-redact",
+      "label": "Snap-Redact",
+      "path": "/snap-redact/",
+      "description": "スクリーンショットを貼る前に、写り込んだ秘密の情報をブラウザの中で黒塗り・モザイクするツールです。"
+    }
+  ]
+}

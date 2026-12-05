@@ -1,0 +1,32 @@
+name: Release Please
+
+# main への push ごとに、リリースの PR（chore: release vX.Y.Z）を作るか更新する。
+# その PR をマージすると、package.json と CHANGELOG.md が更新され、vX.Y.Z のタグと
+# GitHub Release ができる。各ツールの Dependabot はこのタグを見て更新の PR を作る。
+# 組み込みの GITHUB_TOKEN だけを使う（シークレットなし）。
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release-please-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release-please:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: googleapis/release-please-action@v5.0.0
+        with:
+          target-branch: main
+          config-file: release-please-config.json
+          manifest-file: .release-please-manifest.json

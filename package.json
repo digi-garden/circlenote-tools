@@ -1,0 +1,24 @@
+{
+  "name": "@digi-garden/circlenote-tools",
+  "version": "1.0.0",
+  "description": "CircleNote（circle-note.com）で公開中のツールの一覧",
+  "license": "MIT",
+  "type": "module",
+  "files": [
+    "tools.json"
+  ],
+  "exports": {
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/digi-garden/circlenote-tools.git"
+  },
+  "scripts": {
+    "test": "node --test scripts/validate.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
